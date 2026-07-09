@@ -20,25 +20,22 @@ Selected poster presentations, conference abstracts, and external presentation r
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=gvGtbjkAAAAJ&amp;citation_for_view=gvGtbjkAAAAJ:qjMakFHDy7sC">Human cancer models</a></h3>
+      <h3><a href="https://aacrjournals.org/cancerres/article/86/8_Supplement/SY36-02/783266">Human cancer models</a></h3>
       <p>Abstract SY36-02: Human cancer models: From patient-derived systems to clinical translation.</p>
       <p>
-        <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=gvGtbjkAAAAJ&amp;citation_for_view=gvGtbjkAAAAJ:qjMakFHDy7sC">View citation record</a>
+        <a href="https://aacrjournals.org/cancerres/article/86/8_Supplement/SY36-02/783266">View AACR record</a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=gvGtbjkAAAAJ&amp;citation_for_view=gvGtbjkAAAAJ:d1gkVwhDpl0C">PASS-01 PDAC organoids</a></h3>
+      <h3><a href="https://aacrjournals.org/cancerres/article/85/8_Supplement_1/5998/759248">PASS-01 PDAC organoids</a></h3>
       <p>Patient-derived organoids and precision medicine: Insights from the PASS-01 clinical trial in PDAC.</p>
       <p>
-        <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=gvGtbjkAAAAJ&amp;citation_for_view=gvGtbjkAAAAJ:d1gkVwhDpl0C">View citation record</a>
+        <a href="https://aacrjournals.org/cancerres/article/85/8_Supplement_1/5998/759248">View AACR record</a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>More materials</h3>
-      <p>Additional PDFs can be added to <code>posters/</code> as they become available.</p>
-    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
