@@ -38,7 +38,3 @@ Selected poster presentations, conference abstracts, and external presentation r
     <td width="50%" valign="top"></td>
   </tr>
 </table>
-
-## Notes
-
-PDFs are included when a public or locally archived poster file is available. Citation records are linked when the poster or abstract appears to be available as a scholarly record rather than a downloadable PDF.
